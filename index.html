@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Digital CV - Laura Basithah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="floaties" aria-hidden="true"></div><div id="progress" aria-hidden="true"></div>
+
+  <!-- NAVBAR: tiap tombol memanggil satu bagian (section) -->
+  <header class="nav">
+    <a href="#home" class="logo">LB<span>.</span></a>
+    <nav id="menu" aria-label="Navigasi utama">
+      <a href="#home" style="--c:#ff4d8d">Home</a>
+      <a href="#about" style="--c:#7b4dff">About Me</a>
+      <a href="#education" style="--c:#19a7ce">Education</a>
+      <a href="#skills" style="--c:#12b886">Skills</a>
+      <a href="#experience" style="--c:#f08c00">Experience</a>
+      <a href="#portfolio" style="--c:#e8590c">Portfolio</a>
+      <a href="#game" style="--c:#8ed0ff">Game</a>
+      <a href="#contact" style="--c:#d6336c">Contact Me</a>
+    </nav>
+    <button id="musicBtn" class="icon-btn" type="button" aria-label="Putar musik lofi" aria-pressed="false">🎵</button>
+    <button id="sfxBtn" class="icon-btn" type="button" aria-label="Suara efek" aria-pressed="true">🔊</button>
+    <button id="themeBtn" class="icon-btn" aria-label="Ganti tema">🌙</button>
+  </header>
+
+  <main id="stage">
+    <!-- 1. HOME -->
+    <section id="home" class="page hero" style="--c:#ff4d8d">
+      <div>
+        <span class="status"><i></i>Terbuka untuk magang &amp; proyek</span>
+        <p class="hello">Halo, saya</p>
+        <h1>Laura Basithah</h1>
+        <p class="role">Saya seorang <strong id="typing"></strong><span class="caret">|</span></p>
+        <p class="lead">Mahasiswa Teknologi Informasi, Universitas Teuku Umar. Saya membangun website yang rapi, cepat, dan mudah dipakai.</p>
+        <div class="actions">
+          <a href="#portfolio" class="btn primary">Lihat karya saya</a>
+          <a href="#contact" class="btn">Hubungi saya</a>
+          <button id="printBtn" class="btn ghost">Unduh CV (PDF)</button>
+        </div>
+      </div>
+      <figure class="photo">
+        <button class="mascot" id="mascot" type="button" aria-label="Maskot Mochi, klik untuk menyapa"><span class="bubble">Halo! 👋</span>🐱</button>
+        <span class="chip c1">💻 Web Developer</span><span class="chip c2">🎨 UI Design</span><span class="chip c3">🎓 Teknologi Informasi</span>
+        <div class="blob"><img src="assets/foto.png" alt="Foto Laura Basithah" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()"><span class="initials">LB</span></div>
+      </figure>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="page" style="--c:#7b4dff">
+      <h2>About Me</h2>
+      <div class="two">
+        <div>
+          <p>Saya mahasiswa Program Studi Teknologi Informasi di Universitas Teuku Umar, Meulaboh, Aceh Barat. Saya tertarik pada pengembangan web, desain antarmuka, dan cara teknologi membantu pekerjaan sehari-hari.</p>
+          <p>Saya belajar paling baik lewat proyek nyata: mulai dari struktur HTML yang jelas, lalu menambah tampilan dan interaksi seperlunya.</p>
+          <ul class="facts">
+            <li><b>Nama</b> Laura Basithah</li>
+            <li><b>Lahir</b> Meulaboh, 27 Maret 2005</li>
+            <li><b>Alamat</b> Meulaboh, Aceh Barat</li>
+            <li><b>Minat</b> Web development, UI design</li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="s1"><strong data-count="12">0</strong><span>Proyek selesai</span></div>
+          <div class="s2"><strong data-count="5">0</strong><span>Sertifikat</span></div>
+          <div class="s3"><strong data-count="3">0</strong><span>Tahun belajar coding</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION -->
+    <section id="education" class="page" style="--c:#19a7ce">
+      <h2>Education</h2>
+      <div class="cols3">
+        <article class="tint"><time>2023 – sekarang</time><h3>S1 Teknologi Informasi</h3><p>Universitas Teuku Umar, Fakultas Teknik. Fokus pada pemrograman web dan basis data.</p></article>
+        <article class="tint"><time>2020 – 2023</time><h3>MAN 1 Aceh Barat</h3><p>Aktif di organisasi sekolah.</p></article>
+        <article class="tint"><time>2017 – 2020</time><h3>MTsN 1 Aceh Barat</h3><p>Lulus dengan prestasi akademik baik.</p></article>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS -->
+    <section id="skills" class="page" style="--c:#12b886">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill" data-level="90"><div class="skill-top"><span>HTML5</span><b>90%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="80"><div class="skill-top"><span>CSS3</span><b>80%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="65"><div class="skill-top"><span>JavaScript</span><b>65%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="60"><div class="skill-top"><span>PHP &amp; MySQL</span><b>60%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="75"><div class="skill-top"><span>Git &amp; GitHub</span><b>75%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="70"><div class="skill-top"><span>Figma</span><b>70%</b></div><div class="bar"><i></i></div></div>
+      </div>
+      <p class="chips"><span>Komunikasi</span><span>Kerja tim</span><span>Manajemen waktu</span><span>Problem solving</span></p>
+    </section>
+
+    <!-- 5. EXPERIENCE & ACHIEVEMENT -->
+    <section id="experience" class="page" style="--c:#f08c00">
+      <h2>Experience &amp; Achievement</h2>
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" data-tab="exp" aria-selected="true">Experience</button>
+        <button class="tab" role="tab" data-tab="ach" aria-selected="false">Achievement</button>
+      </div>
+      <div id="exp" class="panel active">
+        <article class="tint"><h3>Web Developer Magang</h3><small>Nama Perusahaan · 2026</small><p>Membuat dan memperbaiki halaman website perusahaan, serta menghubungkan formulir ke basis data.</p></article>
+        <article class="tint"><h3>Anggota Divisi Multimedia</h3><small>Himpunan Mahasiswa TI · 2024 – 2025</small><p>Mendesain poster kegiatan dan mengelola website himpunan.</p></article>
+      </div>
+      <div id="ach" class="panel">
+        <article class="tint"><h3>Juara 2 Lomba Desain Web</h3><small>Tingkat Fakultas · 2025</small><p>Membuat website responsif dalam waktu 6 jam.</p></article>
+        <article class="tint"><h3>Sertifikat Dasar Pemrograman Web</h3><small>Dicoding · 2025</small><p>Menyelesaikan kelas HTML, CSS, dan JavaScript dasar.</p></article>
+      </div>
+    </section>
+
+    <!-- 6. PORTFOLIO -->
+    <section id="portfolio" class="page" style="--c:#e8590c">
+      <h2>Portfolio</h2>
+      <div class="filters">
+        <button class="filter active" data-filter="all">Semua</button>
+        <button class="filter" data-filter="web">Website</button>
+        <button class="filter" data-filter="design">Desain</button>
+        <button class="filter" data-filter="app">Aplikasi</button>
+      </div>
+      <div class="cards">
+        <article class="card" data-cat="web" data-title="Website Toko Kopi" data-desc="Website katalog dengan keranjang sederhana dan tampilan responsif." data-tech="HTML, CSS, JavaScript" tabindex="0"><div class="thumb t1">Web</div><h3>Website Toko Kopi</h3><p>Katalog dan keranjang.</p></article>
+        <article class="card" data-cat="design" data-title="Desain UI Aplikasi Kampus" data-desc="Rancangan antarmuka aplikasi informasi kampus, dari wireframe sampai prototipe." data-tech="Figma" tabindex="0"><div class="thumb t2">Desain</div><h3>UI Aplikasi Kampus</h3><p>Prototipe di Figma.</p></article>
+        <article class="card" data-cat="app" data-title="Aplikasi Catatan Tugas" data-desc="Aplikasi daftar tugas dengan penyimpanan data di browser." data-tech="HTML, CSS, JavaScript" tabindex="0"><div class="thumb t3">Aplikasi</div><h3>Catatan Tugas</h3><p>To-do list lokal.</p></article>
+        <article class="card" data-cat="web" data-title="Website Profil Desa" data-desc="Website profil desa berisi berita, galeri, dan peta lokasi." data-tech="HTML, CSS, PHP" tabindex="0"><div class="thumb t4">Web</div><h3>Profil Desa</h3><p>Berita, galeri, peta.</p></article>
+      </div>
+    </section>
+
+    <!-- GAME: cocokkan kartu -->
+    <section id="game" class="page" style="--c:#8ed0ff">
+      <h2>Mini Game</h2>
+      <p>Cari pasangan kartu yang sama. Tidak ada batas waktu, main santai saja 🌿</p>
+      <div class="hud">
+        <span>Langkah <b id="gMoves">0</b></span><span>Pasangan <b id="gPairs">0</b>/6</span><span>Rekor <b id="gBest">–</b></span>
+        <button id="gStart" class="btn primary" type="button">Acak ulang</button>
+      </div>
+      <div id="board" aria-label="Papan kartu"></div>
+      <p id="gMsg" role="status"></p>
+    </section>
+
+    <!-- 7. CONTACT ME -->
+    <section id="contact" class="page" style="--c:#d6336c">
+      <h2>Contact Me</h2>
+      <div class="two">
+        <div>
+          <p>Punya pertanyaan, tawaran kerja, atau ide proyek? Kirim pesan, saya balas secepatnya.</p>
+          <ul class="facts">
+            <li><b>Email</b> <span id="email">laura.bsthaa@gmail.com</span> <button id="copyBtn" class="mini">Salin</button></li>
+            <li><b>WhatsApp</b> <a href="https://wa.me/6285351023366" target="_blank" rel="noopener">0853-5102-3366</a></li>
+            <li><b>GitHub</b> <a href="https://github.com/laurabsthaa" target="_blank" rel="noopener">github.com/laurabsthaa</a></li>
+          </ul>
+        </div>
+        <form id="form" novalidate>
+          <label>Nama<input type="text" id="fName" placeholder="Nama Anda"><em></em></label>
+          <label>Email<input type="email" id="fEmail" placeholder="nama@email.com"><em></em></label>
+          <label>Pesan<textarea id="fMsg" rows="3" placeholder="Tulis pesan minimal 10 karakter"></textarea><em></em></label>
+          <button class="btn primary" type="submit">Kirim pesan</button>
+          <p id="formOk" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bar bawah: panah dan titik navigasi -->
+  <footer class="bottom">
+    <button id="prev" class="icon-btn" aria-label="Bagian sebelumnya">←</button>
+    <div id="dots"></div>
+    <button id="next" class="icon-btn" aria-label="Bagian berikutnya">→</button>
+  </footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button id="mClose" class="icon-btn" aria-label="Tutup">✕</button>
+      <h3 id="mTitle"></h3><p id="mDesc"></p>
+      <p><b>Teknologi:</b> <span id="mTech"></span></p>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
